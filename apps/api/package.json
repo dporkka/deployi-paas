@@ -10,11 +10,11 @@
 	},
 	"dependencies": {
 		"@deployi/server": "workspace:*",
-		"@hono/node-server": "^1.12.1",
+		"@hono/node-server": "^1.19.13",
 		"@hono/zod-validator": "0.3.0",
 		"@nerimity/mimiqueue": "1.2.3",
 		"dotenv": "^16.3.1",
-		"hono": "^4.5.8",
+		"hono": "^4.12.21",
 		"pino": "9.4.0",
 		"pino-pretty": "11.2.2",
 		"react": "18.2.0",
